@@ -108,17 +108,21 @@
 
   <footer>Made with 🩷 by [siapayaaa]</footer>
 
-  <script>
-    function toggleMusic() {
-      const music = document.getElementById('music');
-      if (music.paused) {
-        music.play(open https://youtu.be/W9UW6y3ccBc?si=32EvdL5tM7LjxBIQ);
-      } else {
-        music.pause(pause https://youtu.be/W9UW6y3ccBc?si=32EvdL5tM7LjxBIQ);
-      }
+  <audio id="music" src="lagu-MJ-astro.mp3" loop></audio>
+<button onclick="toggleMusic()">🎵 Play / Pause</button>
+
+<script>
+  function toggleMusic() {
+    const music = document.getElementById('music');
+    if (music.paused) {
+      music.play();
+    } else {
+      music.pause();
     }
-  </script>
+  }
+</script>
 </body>
 </html>
+
 
 
