@@ -102,27 +102,23 @@
       Semoga hari kamu seindah warna pink 🩷 dan seimut babi kecil ini 🐽  
       Terus bahagia, terus bersinar yaa 💫
     </p>
-    <button onclick="toggleMusic()">💖 Play Music 💖</button>
-    <audio id="music" src="https://youtu.be/W9UW6y3ccBc?si=32EvdL5tM7LjxBIQ"></audio>
+    <button onclick="toggleMusic()">💖 Play / Pause Music 💖</button>
+
+    <!-- Musik -->
+    <audio id="music" src="assets/lagu-MJ-astro.mp3" loop></audio>
   </div>
 
   <footer>Made with 🩷 by [siapayaaa]</footer>
 
-  <audio id="music" src="lagu-MJ-astro.mp3" loop></audio>
-<button onclick="toggleMusic()">🎵 Play / Pause</button>
-
-<script>
-  function toggleMusic() {
-    const music = document.getElementById('music');
-    if (music.paused) {
-      music.play();
-    } else {
-      music.pause();
+  <script>
+    function toggleMusic() {
+      const music = document.getElementById('music');
+      if (music.paused) {
+        music.play();
+      } else {
+        music.pause();
+      }
     }
-  }
-</script>
+  </script>
 </body>
 </html>
-
-
-
